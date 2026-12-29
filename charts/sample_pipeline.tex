@@ -1,0 +1,18 @@
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[
+    node distance=1.4cm,
+    box/.style={draw, rounded corners=3pt, minimum width=2.8cm, minimum height=0.9cm, align=center, font=\small}
+]
+    \node[box] (input) {Raw Input\\Data};
+    \node[box, right=of input] (prep) {Preprocessing\\\& Indexing};
+    \node[box, right=of prep] (model) {Proposed\\Model};
+    \node[box, right=of model] (eval) {Evaluation\\Metrics};
+
+    \draw[-{Latex[length=2.5mm]}, thick] (input) -- (prep);
+    \draw[-{Latex[length=2.5mm]}, thick] (prep) -- (model);
+    \draw[-{Latex[length=2.5mm]}, thick] (model) -- (eval);
+\end{tikzpicture}
+\caption{Sample vector pipeline figure rendered directly with TikZ.}
+\label{fig:sample_pipeline}
+\end{figure}
