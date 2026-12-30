@@ -45,7 +45,7 @@ latexmk -pdf -interaction=nonstopmode template.tex
 
 1. **Title & Author Metadata:** Edit `	hesistitle`, `	urkishthesistitle`, `	hesisauthor`, `	hesisdegree`, `	hesismajor`, and `	hesisdate` at the top of `template.tex`.
 2. **Approval Page:** Fill in `\signaturedate`, `	hesiscommitteememberA`–`C` (up to `E` for Ph.D. juries), `	hesissupervisor` (and optional `	hesiscosupervisor`), `	hesisheadofdepartment`, and `	hesisdeanofgraduateschool`.
-3. **Turkish Characters in `iyte.cls`:** Both UTF-8 and classic LaTeX accents (`\c{c}`, `\u{g}`, `{\i}`, `\.{I}`, `\"{o}`, `\c{s}`, `\"{u}`) work inside the `oz` section and author/committee fields.
+3. **Turkish Characters in `iyte.cls`:** Both UTF-8 and classic LaTeX accents (`\c{c}`, `\u{g}`, `{\i}`, `\.{I}`, `\"{o}`, `\c{s}`, `\"{u}`) work inside the `ozet` environment and author/committee fields.
 4. **Graduate School Regulations:** Always cross-check current semester submission rules published by the [İYTE Graduate School](https://lee.iyte.edu.tr/) before final printing.
 
 ---

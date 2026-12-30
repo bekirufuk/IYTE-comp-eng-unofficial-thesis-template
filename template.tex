@@ -29,7 +29,7 @@
 % 1. Title Page Metadata
 % ==============================================================================
 \thesistitle{YOUR THESIS TITLE IN UPPERCASE LETTERS}
-\turkishthesistitle{TEZ BAŞLIĞINIZIN TÜRKÇESİ BÜYÜK HARFLERLE}
+\turkishthesistitle{TEZ BA\c{S}LI\u{G}INIZIN T\"{U}RK\c{C}ES\.{I} B\"{U}Y\"{U}K HARFLERLE}
 
 \thesisauthor{Name SURNAME}
 \thesisdegree{MASTER OF SCIENCE}
@@ -65,9 +65,9 @@ Provide a concise summary of the problem statement, proposed methodology, experi
 \end{abstract}
 \newpage
 
-\begin{oz}
+\begin{ozet}
 Tezinizin problem tan{\i}m{\i}n{\i}, \"{o}nerilen y\"{o}ntemi, deneysel kurulumu ve temel bulgular{\i}n{\i} \"{o}zetleyen T\"{u}rk\c{c}e \"{o}zet metnini bu b\"{o}l\"{u}me ekleyin. \texttt{iyte.cls} s{\i}n{\i}f{\i}nda T\"{u}rk\c{c}e karakterleri g\"{u}venle derlemek i\c{c}in \texttt{\c{c}, \u{g}, {\i}, \.{I}, \"{o}, \c{s}, \"{u}} makrolar{\i}n{\i} veya UTF-8 giri\c{s}ini kullanabilirsiniz.
-\end{oz}
+\end{ozet}
 \newpage
 
 \begin{dedication}
@@ -89,11 +89,13 @@ Acknowledge your thesis supervisor, examining committee, research laboratory col
 \listoffigures
 \newpage
 
-\begin{listofabbreviations}{XXXXXX}
-\item[API] Application Programming Interface
-\item[GPU] Graphics Processing Unit
-\item[NLP] Natural Language Processing
-\end{listofabbreviations}
+\chapter*{LIST OF ABBREVIATIONS}
+\addcontentsline{toc}{chapter}{LIST OF ABBREVIATIONS}
+\begin{tabular}{@{}ll@{}}
+\textbf{API} & Application Programming Interface \\
+\textbf{GPU} & Graphics Processing Unit \\
+\textbf{NLP} & Natural Language Processing \\
+\end{tabular}
 \newpage
 
 % ==============================================================================
