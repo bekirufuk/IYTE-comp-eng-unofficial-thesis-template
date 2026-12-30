@@ -333,14 +333,14 @@
 	{\bfseries\thesisbigfont ACKNOWLEDGMENTS}\\
 	\vspace{2\baselineskip}
 	\quotation
-}{\newpage}
+}{\endquotation\newpage}
 
 \newenvironment{preface}{\thispagestyle{empty}  % hides page number
 	\centering
 	{\bfseries\thesisbigfont PREFACE}\\
 	\vspace{2\baselineskip}
 	\quotation
-}{\newpage}
+}{\endquotation\newpage}
 \makeatother
 
 
@@ -441,7 +441,7 @@
 \let\origcftdot\cftdot
 \addtocontents{lof}{\protect\cftsetpnumwidth{25pt}}
 \addtocontents{lof}{\protect\renewcommand{\protect\cftdot}{}} % Remove the dots
-\phantomsection\addtocontents{lof}{\protect\contentsline{figure}{\numberline{\underline{\textbf{\figurename}~}}}{\underline{\textbf{Page}}}{}{}} % Write the header line
+\providecommand{\phantomsection}{}\phantomsection\addtocontents{lof}{\protect\contentsline{figure}{\numberline{\underline{\textbf{\figurename}~}}}{\underline{\textbf{Page}}}{}{}} % Write the header line
 \addtocontents{lof}{\protect\renewcommand{\protect\cftdot}{\origcftdot}}% Can be written 'expanded' and enable the dots again
 \addtocontents{lof}{\vskip 0.1cm \par}% Some vertical spacing
 % Remove extra line spacing between different chapter figures (https://tex.stackexchange.com/a/793)
