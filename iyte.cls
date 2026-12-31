@@ -69,6 +69,12 @@
 % Turkish and Graphicx problems:
 % https://tex.stackexchange.com/questions/32178/usepackageturkishbabel-and-includegraphics-inconcistency
 \RequirePackage[utf8]{inputenc}
+\DeclareUnicodeCharacter{0130}{\.{I}}
+\DeclareUnicodeCharacter{0131}{\i}
+\DeclareUnicodeCharacter{011E}{\u{G}}
+\DeclareUnicodeCharacter{011F}{\u{g}}
+\DeclareUnicodeCharacter{015E}{\c{S}}
+\DeclareUnicodeCharacter{015F}{\c{s}}
 \RequirePackage[T1]{fontenc}
 \RequirePackage{newtxmath,newtxtext}
 \RequirePackage{graphicx}

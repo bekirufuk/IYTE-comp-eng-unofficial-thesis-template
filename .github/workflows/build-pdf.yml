@@ -26,7 +26,8 @@ jobs:
             texlive-fonts-recommended \
             texlive-fonts-extra \
             texlive-bibtex-extra \
-            texlive-pictures
+            texlive-pictures \
+            texlive-science
 
       - name: Compile template.tex
         run: latexmk -pdf -interaction=nonstopmode -halt-on-error template.tex
